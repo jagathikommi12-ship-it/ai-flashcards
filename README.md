@@ -1,27 +1,19 @@
-# ✨ AI Flashcard Generator
+# AI Flashcard Generator
 
-Turn your lecture notes into interactive flashcards instantly using Claude AI.
+Paste your lecture notes and Claude turns them into interactive flashcards you can study with.
 
-## 🔗 Live Demo
+## Live Demo
 [Try it here](https://jagathikommi12-ship-it.github.io/ai-flashcards)
 
-## 🎯 What it does
-- Paste any notes or textbook content
-- Claude AI generates 6 Q&A flashcard pairs instantly
-- Flip cards to reveal answers
-- Save multiple decks for later
-- Copy all cards to clipboard
+## What it does
+- Paste any notes, textbook content, or study material
+- Claude generates Q&A flashcard pairs from your text
+- Click cards to flip between question and answer
+- Save decks to come back to later
+- Copy all cards to your clipboard
 
-## 🛠️ Tech Stack
-- HTML, CSS, JavaScript
-- Claude Haiku API (Anthropic)
+## Tech
+HTML, CSS, JavaScript, Claude API
 
-## 🚀 How to use
-1. Clone the repo
-2. Open `index.html` with Live Server
-3. Enter your Anthropic API key when prompted
-4. Paste your notes and hit Generate!
-
-## 📚 Part of the "AI for College Life" series
-This is Tool 1/8 in a series of AI tools I'm building to make college life easier.
-Follow along → [github.com/jagathikommi12-ship-it](https://github.com/jagathikommi12-ship-it)
+## Running it locally
+Clone the repo, open `index.html` with Live Server, and enter your Anthropic API key when prompted.
